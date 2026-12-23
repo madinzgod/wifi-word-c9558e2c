@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Geological — photos load one era at a time."
+ENTRY = "Appointment — the internet sees me next Tuesday."
 
 
 def main():
