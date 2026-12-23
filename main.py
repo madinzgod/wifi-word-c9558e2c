@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Heirloom — this download passes to my grandchildren."
+ENTRY = "Taxidermy — stuffed router, glass eyes, no signal."
 
 
 def main():
