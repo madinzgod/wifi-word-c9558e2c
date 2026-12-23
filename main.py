@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Buffering — I've aged out of the show."
+ENTRY = "Geological — photos load one era at a time."
 
 
 def main():
