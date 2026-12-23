@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Appointment — the internet sees me next Tuesday."
+ENTRY = "Heirloom — this download passes to my grandchildren."
 
 
 def main():
