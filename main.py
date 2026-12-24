@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Archaeology — I excavate yesterday's email."
+ENTRY = "Purgatory — every page loads halfway to heaven."
 
 
 def main():
