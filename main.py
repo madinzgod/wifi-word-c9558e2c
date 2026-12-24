@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Fossil — my download predates the dinosaurs."
+ENTRY = "Carrier-pigeon — the bird asked for directions."
 
 
 def main():
