@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Carrier-pigeon — the bird asked for directions."
+ENTRY = "Ouija — we gather round, hoping it answers."
 
 
 def main():
