@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Taxidermy — stuffed router, glass eyes, no signal."
+ENTRY = "Archaeology — I excavate yesterday's email."
 
 
 def main():
